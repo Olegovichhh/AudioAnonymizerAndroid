@@ -1,0 +1,6 @@
+music21==10.5.2
+mido==1.3.3
+numpy
+scipy
+soundfile
+# системные: musescore3 (PDF), fluidsynth + fluid-soundfont-gm (аудио), lame (MP3)
