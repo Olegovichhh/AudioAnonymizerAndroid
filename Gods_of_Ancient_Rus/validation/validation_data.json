@@ -1,0 +1,45 @@
+{
+ "movements": [
+  {
+   "file": "01_Dazhbog",
+   "title": "1. Дажьбог",
+   "bars": 118,
+   "seconds": 310.7,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "file": "02_Stribog",
+   "title": "2. Стрибог",
+   "bars": 140,
+   "seconds": 190.2,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "file": "03_Mokosh",
+   "title": "3. Мокошь",
+   "bars": 76,
+   "seconds": 311.0,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "file": "04_Veles",
+   "title": "4. Велес",
+   "bars": 65,
+   "seconds": 237.7,
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "file": "05_Perun",
+   "title": "5. Перун",
+   "bars": 148,
+   "seconds": 304.2,
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "total_seconds": 1353.9
+}

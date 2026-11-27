@@ -1,0 +1,296 @@
+{
+ "midi": {
+  "01_Dazhbog": {
+   "tracks": 26,
+   "length_s": 311.6,
+   "tempo_events": 99,
+   "timesig_events": 6,
+   "notes": 9479,
+   "hanging_notes": 0,
+   "channels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "program_conflicts": {
+    "12": [
+     9,
+     14
+    ]
+   },
+   "expected_s": 310.7
+  },
+  "02_Stribog": {
+   "tracks": 26,
+   "length_s": 192.2,
+   "tempo_events": 84,
+   "timesig_events": 64,
+   "notes": 5045,
+   "hanging_notes": 0,
+   "channels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15
+   ],
+   "program_conflicts": {},
+   "expected_s": 190.2
+  },
+  "03_Mokosh": {
+   "tracks": 26,
+   "length_s": 313.4,
+   "tempo_events": 97,
+   "timesig_events": 39,
+   "notes": 7062,
+   "hanging_notes": 0,
+   "channels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "program_conflicts": {
+    "12": [
+     9,
+     14
+    ]
+   },
+   "expected_s": 311.0
+  },
+  "04_Veles": {
+   "tracks": 26,
+   "length_s": 238.7,
+   "tempo_events": 94,
+   "timesig_events": 3,
+   "notes": 6370,
+   "hanging_notes": 0,
+   "channels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15
+   ],
+   "program_conflicts": {},
+   "expected_s": 237.7
+  },
+  "05_Perun": {
+   "tracks": 26,
+   "length_s": 306.0,
+   "tempo_events": 149,
+   "timesig_events": 42,
+   "notes": 14947,
+   "hanging_notes": 0,
+   "channels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "program_conflicts": {},
+   "expected_s": 304.2
+  },
+  "FULL": {
+   "tracks": 26,
+   "length_s": 1355.7,
+   "tempo_events": 523,
+   "timesig_events": 154,
+   "notes": 42903,
+   "hanging_notes": 0,
+   "channels": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "program_conflicts": {
+    "12": [
+     9,
+     14
+    ]
+   }
+  }
+ },
+ "xml": {
+  "01_Dazhbog": {
+   "parts": 25,
+   "measures": 118,
+   "notes_xml": 2155,
+   "notes_src_without_ties": 2106,
+   "tempo_marks": 9,
+   "time_sigs": 6,
+   "dynamics": 235,
+   "expected_measures": 118
+  },
+  "02_Stribog": {
+   "parts": 25,
+   "measures": 140,
+   "notes_xml": 3066,
+   "notes_src_without_ties": 3059,
+   "tempo_marks": 4,
+   "time_sigs": 64,
+   "dynamics": 252,
+   "expected_measures": 140
+  },
+  "03_Mokosh": {
+   "parts": 25,
+   "measures": 76,
+   "notes_xml": 903,
+   "notes_src_without_ties": 857,
+   "tempo_marks": 7,
+   "time_sigs": 39,
+   "dynamics": 105,
+   "expected_measures": 76
+  },
+  "04_Veles": {
+   "parts": 25,
+   "measures": 65,
+   "notes_xml": 1120,
+   "notes_src_without_ties": 1109,
+   "tempo_marks": 6,
+   "time_sigs": 3,
+   "dynamics": 153,
+   "expected_measures": 65
+  },
+  "05_Perun": {
+   "parts": 25,
+   "measures": 148,
+   "notes_xml": 5779,
+   "notes_src_without_ties": 5765,
+   "tempo_marks": 9,
+   "time_sigs": 42,
+   "dynamics": 426,
+   "expected_measures": 148
+  }
+ },
+ "audio": {
+  "01_Dazhbog": {
+   "seconds": 310.7,
+   "samplerate": 48000,
+   "subtype": "PCM_24",
+   "peak_dbfs": -6.32,
+   "clipped_samples": 0,
+   "internal_dropouts": 0,
+   "loudest_rms_dbfs": -21.3,
+   "quietest_active_rms_dbfs": -67.6
+  },
+  "02_Stribog": {
+   "seconds": 190.2,
+   "samplerate": 48000,
+   "subtype": "PCM_24",
+   "peak_dbfs": -3.69,
+   "clipped_samples": 0,
+   "internal_dropouts": 0,
+   "loudest_rms_dbfs": -18.8,
+   "quietest_active_rms_dbfs": -64.1
+  },
+  "03_Mokosh": {
+   "seconds": 311.0,
+   "samplerate": 48000,
+   "subtype": "PCM_24",
+   "peak_dbfs": -8.57,
+   "clipped_samples": 0,
+   "internal_dropouts": 0,
+   "loudest_rms_dbfs": -23.7,
+   "quietest_active_rms_dbfs": -83.3
+  },
+  "04_Veles": {
+   "seconds": 237.7,
+   "samplerate": 48000,
+   "subtype": "PCM_24",
+   "peak_dbfs": -3.36,
+   "clipped_samples": 0,
+   "internal_dropouts": 0,
+   "loudest_rms_dbfs": -19.6,
+   "quietest_active_rms_dbfs": -71.9
+  },
+  "05_Perun": {
+   "seconds": 316.9,
+   "samplerate": 48000,
+   "subtype": "PCM_24",
+   "peak_dbfs": -1.0,
+   "clipped_samples": 0,
+   "internal_dropouts": 1,
+   "loudest_rms_dbfs": -15.3,
+   "quietest_active_rms_dbfs": -89.3
+  },
+  "FULL": {
+   "seconds": 1366.6,
+   "samplerate": 48000,
+   "subtype": "PCM_24",
+   "peak_dbfs": -1.0,
+   "clipped_samples": 0,
+   "internal_dropouts": 1,
+   "loudest_rms_dbfs": -15.9,
+   "quietest_active_rms_dbfs": -88.6
+  }
+ }
+}
