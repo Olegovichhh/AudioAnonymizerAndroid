@@ -1,0 +1,7 @@
+# Репозиторий публичный: не публикуем сторонний караоке-MIDI и производный от песни материал
+source.mid
+analysis/melody.json
+analysis/counterline.json
+out/*.mid
+*.zip
+__pycache__/
