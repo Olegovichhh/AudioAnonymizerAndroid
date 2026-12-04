@@ -28,7 +28,7 @@ def build(sc):
     mel += place(s, 8, 2, line('C5/1 B4/1'), DYN['pp'] + 5, 'cl')
     mel += place(s, 11, 0, line('Eb4/4 | E4/2 D4/2'), DYN['p'], 'M1 hn')
     mel += place(s, 13, 0, line('F4/2 G4/2 | Ab4/3 G4/1'), DYN['pp'] + 5, 'cl')
-    mel += place(s, 15, 0, line('E5/2 D5/2 | C5/2 Eb5/1 D5/1'), DYN['p'], 'fl')
+    mel += place(s, 15, 0, line('E5/2 D5/2 | C5/2 F#5/1 D5/1'), DYN['p'], 'fl')
     sc.add('Melody', mel)
 
     # --- подголосок: M2 остинато (т. 1–8 буквально, 13–16 адаптировано) ---

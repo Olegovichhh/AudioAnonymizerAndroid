@@ -3,7 +3,7 @@
 from model import DYN, PPQ, Note, P
 from harmony import chord_timeline
 from motifs import line, place, song, VERSE, PRECHORUS, CHORUS, shift, transpose
-from texture import tempo_set, tempo_ramp, voice, harmony_notes, bass_notes, chord_pitches, lh_arp, pedal, sweep
+from texture import tempo_set, tempo_ramp, voice, harmony_notes, bass_notes, chord_pitches, lh_arp, pedal, sweep, avoid_m2
 
 KEY = 'II'
 MOTIFS = [
@@ -58,8 +58,9 @@ def build(sc):
         pno += lh_arp(s, t, d, c, DYN['p'], lo=38, hi=62)
     # предприпев: проход 1 — аккорды четвертями; проход 2 — арпеджио шестнадцатыми
     for t, d, c, b, bt in by_bar(11, 14):
-        top = 71
-        pcs = [p for p in chord_pitches(c, 55, top, tens=True)][-4:]
+        ins = [n.pitch for n in mel if n.start < t + d and n.start + n.dur > t]
+        top = min(71, (min(ins) - 3) if ins else 71)
+        pcs = [p for p in chord_pitches(c, 50, top, tens=False)][-4:]
         tt = t
         while tt < t + d:
             for p in pcs:
@@ -67,7 +68,7 @@ def build(sc):
             tt += PPQ
         pno.append(Note(t, d, min(p for p in range(31, 43) if p % 12 == c.bass), DYN['mp'], 'lh'))
     for t, d, c, b, bt in by_bar(15, 18):
-        ps = chord_pitches(c, 60, 86, tens=True)
+        ps = chord_pitches(c, 50, 72, tens=False)
         pno += sweep(s, b, bt, d / PPQ, ps, 4, 'updown', DYN['mp'] - 4, DYN['mp'] + 4)
         pno.append(Note(t, d, min(p for p in range(31, 43) if p % 12 == c.bass), DYN['mp'], 'lh'))
     # припев: фигурации над мелодией валторн
@@ -79,6 +80,7 @@ def build(sc):
     pno += place(s, 27, 0, line('r/1 B5/.5 B5/.5 B5/.5 G5/.25 B5/.75 D6/1 | D6/3'), DYN['p'], 'mel M3')
     pno += place(s, 27, 0, line('G2+D3+F#3+A3+B3/4 | G2+D3+F#3+A3/3'), DYN['pp'], 'lh', contour=False)
     pno += place(s, 28, 3, line('Bb2+F3+A3+D4/1'), DYN['p'], 'lh', contour=False)
+    pno = avoid_m2(pno, mel)
     sc.add('Piano Solo', pno)
     sc.add_cc('Piano Solo', pedal(tl))
 

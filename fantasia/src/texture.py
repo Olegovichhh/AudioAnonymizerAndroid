@@ -171,3 +171,15 @@ def pedal(timeline, lag=40, release_at=None):
     if release_at is not None:
         ev.append((release_at, 64, 0))
     return ev
+
+
+def avoid_m2(notes, mel, keep_tags=('mel',)):
+    """Убрать из аккомпанемента звуки, дающие малую секунду с мелодией в момент своего начала."""
+    out = []
+    for n in notes:
+        if any(k in n.tag for k in keep_tags):
+            out.append(n); continue
+        bad = any(m.start <= n.start + 30 < m.start + m.dur and abs(m.pitch - n.pitch) == 1 for m in mel)
+        if not bad:
+            out.append(n)
+    return out

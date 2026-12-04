@@ -166,3 +166,81 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+
+# ===================== DAW-проверки (Фазы 4–7) =====================
+def daw_report(orc, keys, path):
+    from instruments import INSTR, WINDS
+    sc = orc.sc
+    L = [f'# VALIDATION — DAW, разделы {", ".join(keys)}', '']
+    # 1. диапазоны
+    bad = []
+    for ins in INSTR:
+        if ins.family == 'kit':
+            continue
+        for n in orc.tracks[ins.name]:
+            if not ins.lo <= n.pitch <= ins.hi:
+                bad.append(f'{ins.name}: {pname(n.pitch)}')
+    L += ['## 1. Диапазоны', f'Нот вне диапазона: {len(bad)}'] + [f'- {b}' for b in bad[:30]] + ['']
+    # 2. полифония (на старте каждой ноты)
+    pol = []
+    for ins in INSTR:
+        if ins.family in ('kit', 'solo', 'pluck', 'rhythm') and ins.name not in ('Violin Solo', 'Bass Guitar'):
+            continue
+        ns = sorted(orc.tracks[ins.name], key=lambda n: n.start)
+        worst = 0
+        for n in ns:
+            tt = n.start + 40          # игнорировать legato-перекрытия и гуманизацию
+            k = len({m.pitch for m in ns if m.start <= tt and m.start + m.dur > tt})
+            if k > ins.poly:
+                worst = max(worst, k)
+                s = sc.section_at(n.start); b, bt = s.bar_of(n.start)
+                if len(pol) < 40:
+                    pol.append(f'{ins.name}: {k} > {ins.poly} ({s.key} т.{b} доля {bt + 1:g})')
+    L += ['## 2. Полифония (голосов ≤ исполнителей)', f'Нарушений: {len(pol)}'] + [f'- {p}' for p in pol] + ['']
+    # 5. каналы
+    pc = [(i.port, i.channel) for i in INSTR]
+    L += ['## 5. Каналы', f'Уникальных пар порт/канал: {len(set(pc))} из {len(pc)} — {"OK" if len(set(pc)) == len(pc) else "КОНФЛИКТ"}', '']
+    # 7. дыхание
+    from expression import phrases
+    br = []
+    for ins in INSTR:
+        if ins.name not in WINDS:
+            continue
+        for ph in phrases(orc.tracks[ins.name], gap=PPQ // 2):
+            t0, t1 = ph[0].start, max(n.start + n.dur for n in ph)
+            dur = sc.seconds(t1) - sc.seconds(t0)
+            if dur > 8.0:
+                s = sc.section_at(t0); b, _ = s.bar_of(t0)
+                br.append(f'{ins.name}: фраза {dur:.1f} с ({s.key} т.{b})')
+    L += ['## 7. Дыхание духовых (≤ 8 с без паузы ≥ 1/8)', f'Нарушений: {len(br)}'] + [f'- {b}' for b in br] + ['']
+    # мелодия не тонет: малые секунды с ведущим голосом на сильных долях
+    leads = []
+    for ins in INSTR:
+        for n in orc.tracks[ins.name]:
+            if 'lead' in n.tag or (ins.name == 'Piano Solo' and 'mel' in n.tag):
+                leads.append((ins.name, n))
+    m2 = []
+    for s, bar, b, T in strong_ticks(sc):
+        if s.key not in keys:
+            continue
+        T = T + 30
+        lp = [(nm, n.pitch) for nm, n in leads if n.start <= T < n.start + n.dur]
+        if not lp:
+            continue
+        for ins in INSTR:
+            if ins.family == 'kit':
+                continue
+            for n in orc.tracks[ins.name]:
+                if n.start <= T < n.start + n.dur and 'lead' not in n.tag and 'mel' not in n.tag:
+                    for nm, p in lp:
+                        if abs(n.pitch - p) == 1:
+                            m2.append(f'{s.key} т.{bar} доля {b + 1}: {ins.name} {pname(n.pitch)} против {nm} {pname(p)}')
+    L += ['## Мелодия не тонет: малые секунды с ведущим голосом на сильных долях', f'Нарушений: {len(m2)}'] + [f'- {x}' for x in m2[:40]] + ['']
+    # список треков
+    L += ['## Треки', '', '| # | Трек | GM | Порт/кан. | Нот |', '|---|---|---|---|---|']
+    for i, ins in enumerate(INSTR, 1):
+        L.append(f'| {i} | {ins.name} | {ins.program} | {ins.port}/{ins.channel} | {len(orc.tracks[ins.name])} |')
+    txt = '\n'.join(L) + '\n'
+    open(path, 'w').write(txt)
+    print(txt)
