@@ -1,0 +1,201 @@
+{
+  "version": "1.0",
+  "meter": "4/4",
+  "ppq": 960,
+  "total_bars": 198,
+  "estimated_seconds": 375.493,
+  "sections": [
+    {
+      "id": "A",
+      "title": "Я волна",
+      "bar_start": 1,
+      "bar_end": 28,
+      "bars": 28,
+      "start_seconds": 0,
+      "duration_seconds": 51.692,
+      "key_center": "Gm",
+      "transpose_semitones": 0,
+      "source_id": "volna",
+      "source_ranges_inclusive": [
+        [
+          1,
+          8
+        ],
+        [
+          25,
+          44
+        ]
+      ],
+      "comment": "Intro + отмеченные Transition/B1/B2; исходный такт 8 → 25"
+    },
+    {
+      "id": "T1",
+      "title": "Переход I",
+      "bar_start": 29,
+      "bar_end": 36,
+      "bars": 8,
+      "start_seconds": 51.692,
+      "duration_seconds": 14.492,
+      "key_center": "Gm → Am",
+      "transpose_semitones": 0,
+      "source_id": null,
+      "source_ranges_inclusive": [],
+      "comment": "Общий аккорд через F и Dm"
+    },
+    {
+      "id": "B",
+      "title": "Ты меня не ищи",
+      "bar_start": 37,
+      "bar_end": 68,
+      "bars": 32,
+      "start_seconds": 66.185,
+      "duration_seconds": 56.889,
+      "key_center": "Am",
+      "transpose_semitones": 0,
+      "source_id": "virus",
+      "source_ranges_inclusive": [
+        [
+          29,
+          60
+        ]
+      ],
+      "comment": "29–44 область припева; 45–60 хук; отсутствие подтверждённой вокальной дорожки"
+    },
+    {
+      "id": "T2",
+      "title": "Переход II",
+      "bar_start": 69,
+      "bar_end": 76,
+      "bars": 8,
+      "start_seconds": 123.074,
+      "duration_seconds": 13.965,
+      "key_center": "Am → Cm",
+      "transpose_semitones": 0,
+      "source_id": null,
+      "source_ranges_inclusive": [],
+      "comment": "Dm → Dø7; G7 → Cm"
+    },
+    {
+      "id": "C",
+      "title": "Солнышко",
+      "bar_start": 77,
+      "bar_end": 108,
+      "bars": 32,
+      "start_seconds": 137.039,
+      "duration_seconds": 54.857,
+      "key_center": "Cm",
+      "transpose_semitones": 0,
+      "source_id": "solnyshko",
+      "source_ranges_inclusive": [
+        [
+          38,
+          69
+        ]
+      ],
+      "comment": "38–53 припев; 54–69 инструментальная реприза"
+    },
+    {
+      "id": "T3",
+      "title": "Переход III",
+      "bar_start": 109,
+      "bar_end": 116,
+      "bars": 8,
+      "start_seconds": 191.896,
+      "duration_seconds": 15.372,
+      "key_center": "Cm → Fm",
+      "transpose_semitones": 0,
+      "source_id": null,
+      "source_ranges_inclusive": [],
+      "comment": "От G(7) к Cm и затем к Fm"
+    },
+    {
+      "id": "D",
+      "title": "Зима в сердце",
+      "bar_start": 117,
+      "bar_end": 142,
+      "bars": 26,
+      "start_seconds": 207.268,
+      "duration_seconds": 56.216,
+      "key_center": "Fm",
+      "transpose_semitones": 0,
+      "source_id": "zima",
+      "source_ranges_inclusive": [
+        [
+          13,
+          38
+        ]
+      ],
+      "comment": "13–20 тема, 21–28 связующий раздел, 29–38 следующая фраза и выход"
+    },
+    {
+      "id": "T4",
+      "title": "Переход IV",
+      "bar_start": 143,
+      "bar_end": 150,
+      "bars": 8,
+      "start_seconds": 263.484,
+      "duration_seconds": 16.632,
+      "key_center": "Fm → Ebm (через Eb и Abm)",
+      "transpose_semitones": 0,
+      "source_id": null,
+      "source_ranges_inclusive": [],
+      "comment": "Eb → Abm → Cb → Fø7 → Bb7"
+    },
+    {
+      "id": "E",
+      "title": "Седьмой лепесток",
+      "bar_start": 151,
+      "bar_end": 178,
+      "bars": 28,
+      "start_seconds": 280.116,
+      "duration_seconds": 56.0,
+      "key_center": "Ebm",
+      "transpose_semitones": 0,
+      "source_id": "lepestok",
+      "source_ranges_inclusive": [
+        [
+          1,
+          8
+        ],
+        [
+          25,
+          44
+        ]
+      ],
+      "comment": "Нумерация PDF: пустой вступительный такт до цифры 1 исключён; 8→25 — предполагаемый обманный оборот, проверить"
+    },
+    {
+      "id": "T5",
+      "title": "Возвращение",
+      "bar_start": 179,
+      "bar_end": 186,
+      "bars": 8,
+      "start_seconds": 336.116,
+      "duration_seconds": 15.369,
+      "key_center": "Ebm → Gm",
+      "transpose_semitones": 0,
+      "source_id": null,
+      "source_ranges_inclusive": [],
+      "comment": "Ebm → Eb → Cm → Aø7 → D7"
+    },
+    {
+      "id": "A_coda",
+      "title": "Реприза и кода",
+      "bar_start": 187,
+      "bar_end": 198,
+      "bars": 12,
+      "start_seconds": 351.485,
+      "duration_seconds": 24.008,
+      "key_center": "Gm",
+      "transpose_semitones": 0,
+      "source_id": "volna",
+      "source_ranges_inclusive": [
+        [
+          29,
+          36
+        ]
+      ],
+      "comment": "187–194 источник 29–36, 195–198 новая кода; ritardando только с 195"
+    }
+  ]
+}

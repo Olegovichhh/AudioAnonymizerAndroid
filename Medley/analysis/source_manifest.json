@@ -1,0 +1,993 @@
+[
+  {
+    "id": "volna",
+    "title": "Я волна",
+    "original_filename": "Volna_Reharmonized_Rachmaninoff.mid",
+    "path": "sources/volna.mid",
+    "bytes": 13916,
+    "sha256": "23bf599f49f4c795343168e2872bb816dcc9d51ed220a647ad2d06da1409668b",
+    "type": 1,
+    "ppq": 480,
+    "duration_seconds": 119.99988,
+    "tracks": [
+      {
+        "index": 0,
+        "name": "Volna - Reharmonized (Rachmaninoff)",
+        "notes_on": 0,
+        "paired_notes": 0,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [],
+        "programs_0based": [],
+        "text_events": 2,
+        "first_beat": null,
+        "last_beat": null,
+        "min_note": null,
+        "max_note": null
+      },
+      {
+        "index": 1,
+        "name": "Piano RH",
+        "notes_on": 802,
+        "paired_notes": 802,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          0
+        ],
+        "programs_0based": [
+          [
+            0,
+            0
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 0.0,
+        "last_beat": 259.875,
+        "min_note": 53,
+        "max_note": 86
+      },
+      {
+        "index": 2,
+        "name": "Piano LH",
+        "notes_on": 541,
+        "paired_notes": 541,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          1
+        ],
+        "programs_0based": [
+          [
+            1,
+            0
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 0.0,
+        "last_beat": 259.875,
+        "min_note": 22,
+        "max_note": 62
+      }
+    ],
+    "meta_events": [
+      {
+        "track": 0,
+        "tick": 0,
+        "beat": 0.0,
+        "event": {
+          "type": "set_tempo",
+          "tempo": 461538,
+          "time": 0
+        }
+      },
+      {
+        "track": 0,
+        "tick": 0,
+        "beat": 0.0,
+        "event": {
+          "type": "time_signature",
+          "numerator": 4,
+          "denominator": 4,
+          "clocks_per_click": 24,
+          "notated_32nd_notes_per_beat": 8,
+          "time": 0
+        }
+      },
+      {
+        "track": 0,
+        "tick": 0,
+        "beat": 0.0,
+        "event": {
+          "type": "key_signature",
+          "key": "Gm",
+          "time": 0
+        }
+      },
+      {
+        "track": 0,
+        "tick": 0,
+        "beat": 0.0,
+        "event": {
+          "type": "marker",
+          "text": "Intro (bars 1-8) - dolce, misterioso",
+          "time": 0
+        }
+      },
+      {
+        "track": 0,
+        "tick": 15360,
+        "beat": 32.0,
+        "event": {
+          "type": "marker",
+          "text": "A1 (bars 9-16) - cantabile, poco crescendo",
+          "time": 15360
+        }
+      },
+      {
+        "track": 0,
+        "tick": 30720,
+        "beat": 64.0,
+        "event": {
+          "type": "marker",
+          "text": "A2 (bars 17-24) - espressivo, crescendo",
+          "time": 15360
+        }
+      },
+      {
+        "track": 0,
+        "tick": 46080,
+        "beat": 96.0,
+        "event": {
+          "type": "marker",
+          "text": "Transition (bars 25-28) - poco misterioso",
+          "time": 15360
+        }
+      },
+      {
+        "track": 0,
+        "tick": 53760,
+        "beat": 112.0,
+        "event": {
+          "type": "marker",
+          "text": "B1 (bars 29-36) - appassionato",
+          "time": 7680
+        }
+      },
+      {
+        "track": 0,
+        "tick": 69120,
+        "beat": 144.0,
+        "event": {
+          "type": "marker",
+          "text": "B2 (bars 37-44) - agitato, con passione",
+          "time": 15360
+        }
+      },
+      {
+        "track": 0,
+        "tick": 84480,
+        "beat": 176.0,
+        "event": {
+          "type": "marker",
+          "text": "A'1 (bars 45-52) - cantabile, con moto",
+          "time": 15360
+        }
+      },
+      {
+        "track": 0,
+        "tick": 99840,
+        "beat": 208.0,
+        "event": {
+          "type": "marker",
+          "text": "A'2 (bars 53-60) - maestoso, grandioso, con passione",
+          "time": 15360
+        }
+      },
+      {
+        "track": 0,
+        "tick": 115200,
+        "beat": 240.0,
+        "event": {
+          "type": "marker",
+          "text": "Coda (bars 61-65) - morendo, dolcissimo",
+          "time": 15360
+        }
+      }
+    ]
+  },
+  {
+    "id": "virus",
+    "title": "Ты меня не ищи",
+    "original_filename": "Ты Меня Не Ищи 6 (GS) (Караоке).mid",
+    "path": "sources/virus.mid",
+    "bytes": 50402,
+    "sha256": "f8551bd95e4d6ed28cec7d32bac5f53c7781be7d1c1494abffed2031028d97ff",
+    "type": 1,
+    "ppq": 192,
+    "duration_seconds": 252.384006875,
+    "tracks": [
+      {
+        "index": 0,
+        "name": "Virus - \"Òû ìåíÿ íå èùè\"",
+        "notes_on": 0,
+        "paired_notes": 0,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [],
+        "programs_0based": [],
+        "text_events": 0,
+        "first_beat": null,
+        "last_beat": null,
+        "min_note": null,
+        "max_note": null
+      },
+      {
+        "index": 1,
+        "name": "Drum",
+        "notes_on": 3482,
+        "paired_notes": 3482,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          9
+        ],
+        "programs_0based": [
+          [
+            9,
+            24
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 0.16666666666666666,
+        "last_beat": 567.8645833333334,
+        "min_note": 28,
+        "max_note": 70
+      },
+      {
+        "index": 2,
+        "name": "Words",
+        "notes_on": 0,
+        "paired_notes": 0,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [],
+        "programs_0based": [],
+        "text_events": 254,
+        "first_beat": null,
+        "last_beat": null,
+        "min_note": null,
+        "max_note": null
+      },
+      {
+        "index": 3,
+        "name": "Bass2",
+        "notes_on": 144,
+        "paired_notes": 144,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          2
+        ],
+        "programs_0based": [
+          [
+            2,
+            39
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 32.489583333333336,
+        "last_beat": 239.96354166666666,
+        "min_note": 29,
+        "max_note": 45
+      },
+      {
+        "index": 4,
+        "name": "String1",
+        "notes_on": 346,
+        "paired_notes": 346,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          3
+        ],
+        "programs_0based": [
+          [
+            3,
+            51
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 47.932291666666664,
+        "last_beat": 503.2708333333333,
+        "min_note": 65,
+        "max_note": 93
+      },
+      {
+        "index": 5,
+        "name": "Saw.Liad",
+        "notes_on": 1670,
+        "paired_notes": 1670,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          5
+        ],
+        "programs_0based": [
+          [
+            5,
+            81
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 79.96354166666667,
+        "last_beat": 567.7395833333334,
+        "min_note": 41,
+        "max_note": 77
+      },
+      {
+        "index": 6,
+        "name": "Bass1",
+        "notes_on": 664,
+        "paired_notes": 664,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          6
+        ],
+        "programs_0based": [
+          [
+            6,
+            38
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 32.557291666666664,
+        "last_beat": 535.9427083333334,
+        "min_note": 29,
+        "max_note": 36
+      },
+      {
+        "index": 7,
+        "name": "New.Age.PD",
+        "notes_on": 276,
+        "paired_notes": 276,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          7
+        ],
+        "programs_0based": [
+          [
+            7,
+            88
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 47.880208333333336,
+        "last_beat": 503.1979166666667,
+        "min_note": 65,
+        "max_note": 76
+      },
+      {
+        "index": 8,
+        "name": "Grand",
+        "notes_on": 254,
+        "paired_notes": 254,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          0
+        ],
+        "programs_0based": [
+          [
+            0,
+            0
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 47.854166666666664,
+        "last_beat": 504.5729166666667,
+        "min_note": 69,
+        "max_note": 79
+      }
+    ],
+    "meta_events": [
+      {
+        "track": 0,
+        "tick": 0,
+        "beat": 0.0,
+        "event": {
+          "type": "set_tempo",
+          "tempo": 444444,
+          "time": 0
+        }
+      },
+      {
+        "track": 0,
+        "tick": 0,
+        "beat": 0.0,
+        "event": {
+          "type": "time_signature",
+          "numerator": 4,
+          "denominator": 4,
+          "clocks_per_click": 24,
+          "notated_32nd_notes_per_beat": 8,
+          "time": 0
+        }
+      },
+      {
+        "track": 0,
+        "tick": 0,
+        "beat": 0.0,
+        "event": {
+          "type": "key_signature",
+          "key": "C",
+          "time": 0
+        }
+      }
+    ]
+  },
+  {
+    "id": "solnyshko",
+    "title": "Солнышко",
+    "original_filename": "solnyshko_[collection_rusmidicom].mid",
+    "path": "sources/solnyshko.mid",
+    "bytes": 51162,
+    "sha256": "fe0d6591115be388c14f2e59c8ab1fd4353636f5e193b4a520bb58f84dee114c",
+    "type": 1,
+    "ppq": 120,
+    "duration_seconds": 244.7283267,
+    "tracks": [
+      {
+        "index": 0,
+        "name": "",
+        "notes_on": 0,
+        "paired_notes": 0,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [],
+        "programs_0based": [],
+        "text_events": 0,
+        "first_beat": null,
+        "last_beat": null,
+        "min_note": null,
+        "max_note": null
+      },
+      {
+        "index": 1,
+        "name": "Words",
+        "notes_on": 650,
+        "paired_notes": 650,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          0
+        ],
+        "programs_0based": [
+          [
+            0,
+            0
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 85.0,
+        "last_beat": 571.0333333333333,
+        "min_note": 71,
+        "max_note": 82
+      },
+      {
+        "index": 2,
+        "name": "Words",
+        "notes_on": 0,
+        "paired_notes": 0,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [],
+        "programs_0based": [],
+        "text_events": 317,
+        "first_beat": null,
+        "last_beat": null,
+        "min_note": null,
+        "max_note": null
+      },
+      {
+        "index": 3,
+        "name": "",
+        "notes_on": 894,
+        "paired_notes": 894,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          1
+        ],
+        "programs_0based": [
+          [
+            1,
+            87
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 4.0,
+        "last_beat": 563.9166666666666,
+        "min_note": 65,
+        "max_note": 80
+      },
+      {
+        "index": 4,
+        "name": "",
+        "notes_on": 1005,
+        "paired_notes": 1005,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          2
+        ],
+        "programs_0based": [
+          [
+            2,
+            39
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 4.0,
+        "last_beat": 564.0,
+        "min_note": 22,
+        "max_note": 46
+      },
+      {
+        "index": 5,
+        "name": "",
+        "notes_on": 25,
+        "paired_notes": 25,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          3
+        ],
+        "programs_0based": [
+          [
+            3,
+            95
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 244.0,
+        "last_beat": 276.0,
+        "min_note": 68,
+        "max_note": 86
+      },
+      {
+        "index": 6,
+        "name": "",
+        "notes_on": 5,
+        "paired_notes": 5,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          4
+        ],
+        "programs_0based": [
+          [
+            4,
+            119
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 17.916666666666668,
+        "last_beat": 500.25,
+        "min_note": 66,
+        "max_note": 72
+      },
+      {
+        "index": 7,
+        "name": "",
+        "notes_on": 248,
+        "paired_notes": 248,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          5
+        ],
+        "programs_0based": [
+          [
+            5,
+            27
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 4.0,
+        "last_beat": 500.0,
+        "min_note": 60,
+        "max_note": 68
+      },
+      {
+        "index": 8,
+        "name": "",
+        "notes_on": 580,
+        "paired_notes": 580,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          6
+        ],
+        "programs_0based": [
+          [
+            6,
+            90
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 52.5,
+        "last_beat": 564.0,
+        "min_note": 53,
+        "max_note": 77
+      },
+      {
+        "index": 9,
+        "name": "",
+        "notes_on": 252,
+        "paired_notes": 252,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          7
+        ],
+        "programs_0based": [
+          [
+            7,
+            17
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 148.5,
+        "last_beat": 564.0,
+        "min_note": 53,
+        "max_note": 65
+      },
+      {
+        "index": 10,
+        "name": "",
+        "notes_on": 462,
+        "paired_notes": 462,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          8
+        ],
+        "programs_0based": [
+          [
+            8,
+            86
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 122.5,
+        "last_beat": 563.75,
+        "min_note": 53,
+        "max_note": 77
+      },
+      {
+        "index": 11,
+        "name": "",
+        "notes_on": 2339,
+        "paired_notes": 2339,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          9
+        ],
+        "programs_0based": [
+          [
+            9,
+            0
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 4.0,
+        "last_beat": 564.25,
+        "min_note": 28,
+        "max_note": 57
+      },
+      {
+        "index": 12,
+        "name": "",
+        "notes_on": 396,
+        "paired_notes": 396,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          10
+        ],
+        "programs_0based": [
+          [
+            10,
+            81
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 212.0,
+        "last_beat": 564.0,
+        "min_note": 53,
+        "max_note": 75
+      },
+      {
+        "index": 13,
+        "name": "Words",
+        "notes_on": 0,
+        "paired_notes": 0,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [],
+        "programs_0based": [],
+        "text_events": 0,
+        "first_beat": null,
+        "last_beat": null,
+        "min_note": null,
+        "max_note": null
+      },
+      {
+        "index": 14,
+        "name": "",
+        "notes_on": 28,
+        "paired_notes": 28,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          11
+        ],
+        "programs_0based": [
+          [
+            11,
+            101
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 276.0,
+        "last_beat": 340.0,
+        "min_note": 43,
+        "max_note": 68
+      },
+      {
+        "index": 15,
+        "name": "",
+        "notes_on": 20,
+        "paired_notes": 20,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          12
+        ],
+        "programs_0based": [
+          [
+            12,
+            48
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 276.0,
+        "last_beat": 340.0,
+        "min_note": 63,
+        "max_note": 83
+      },
+      {
+        "index": 16,
+        "name": "",
+        "notes_on": 169,
+        "paired_notes": 169,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          13
+        ],
+        "programs_0based": [
+          [
+            13,
+            63
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 276.0,
+        "last_beat": 500.0,
+        "min_note": 55,
+        "max_note": 63
+      },
+      {
+        "index": 17,
+        "name": "",
+        "notes_on": 24,
+        "paired_notes": 24,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          14
+        ],
+        "programs_0based": [
+          [
+            14,
+            116
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 292.0,
+        "last_beat": 308.0,
+        "min_note": 48,
+        "max_note": 48
+      },
+      {
+        "index": 18,
+        "name": "",
+        "notes_on": 246,
+        "paired_notes": 246,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          15
+        ],
+        "programs_0based": [
+          [
+            15,
+            25
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 4.0,
+        "last_beat": 500.0,
+        "min_note": 72,
+        "max_note": 80
+      }
+    ],
+    "meta_events": [
+      {
+        "track": 0,
+        "tick": 0,
+        "beat": 0.0,
+        "event": {
+          "type": "time_signature",
+          "numerator": 4,
+          "denominator": 4,
+          "clocks_per_click": 24,
+          "notated_32nd_notes_per_beat": 8,
+          "time": 0
+        }
+      },
+      {
+        "track": 0,
+        "tick": 0,
+        "beat": 0.0,
+        "event": {
+          "type": "key_signature",
+          "key": "C",
+          "time": 0
+        }
+      },
+      {
+        "track": 0,
+        "tick": 0,
+        "beat": 0.0,
+        "event": {
+          "type": "set_tempo",
+          "tempo": 428571,
+          "time": 0
+        }
+      }
+    ]
+  },
+  {
+    "id": "zima",
+    "title": "Зима в сердце",
+    "original_filename": "gosti-iz-budushchego_zima-v-serdtse_piano-solo.mid",
+    "path": "sources/zima.mid",
+    "bytes": 13557,
+    "sha256": "ac56aeddb37fd0883d84c178f58eceeeebea1983610b81d19b4bd870858b484e",
+    "type": 1,
+    "ppq": 960,
+    "duration_seconds": 214.05400706145832,
+    "tracks": [
+      {
+        "index": 0,
+        "name": "",
+        "notes_on": 0,
+        "paired_notes": 0,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [],
+        "programs_0based": [],
+        "text_events": 0,
+        "first_beat": null,
+        "last_beat": null,
+        "min_note": null,
+        "max_note": null
+      },
+      {
+        "index": 1,
+        "name": "??????????",
+        "notes_on": 765,
+        "paired_notes": 765,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          0
+        ],
+        "programs_0based": [
+          [
+            0,
+            0
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 16.0,
+        "last_beat": 396.0,
+        "min_note": 55,
+        "max_note": 84
+      },
+      {
+        "index": 2,
+        "name": "Piano",
+        "notes_on": 612,
+        "paired_notes": 612,
+        "unmatched_off": 0,
+        "unclosed_on": 0,
+        "channels_0based": [
+          1
+        ],
+        "programs_0based": [
+          [
+            1,
+            0
+          ]
+        ],
+        "text_events": 0,
+        "first_beat": 0.0,
+        "last_beat": 388.0,
+        "min_note": 32,
+        "max_note": 67
+      }
+    ],
+    "meta_events": [
+      {
+        "track": 0,
+        "tick": 0,
+        "beat": 0.0,
+        "event": {
+          "type": "time_signature",
+          "numerator": 4,
+          "denominator": 4,
+          "clocks_per_click": 24,
+          "notated_32nd_notes_per_beat": 8,
+          "time": 0
+        }
+      },
+      {
+        "track": 0,
+        "tick": 0,
+        "beat": 0.0,
+        "event": {
+          "type": "key_signature",
+          "key": "Ab",
+          "time": 0
+        }
+      },
+      {
+        "track": 0,
+        "tick": 0,
+        "beat": 0.0,
+        "event": {
+          "type": "set_tempo",
+          "tempo": 540539,
+          "time": 0
+        }
+      }
+    ]
+  },
+  {
+    "id": "lepestok",
+    "title": "Седьмой лепесток",
+    "original_filename": "Anton_Tokarev_-_Sedmoy_lepestok_noty.pdf",
+    "path": "sources/lepestok.pdf",
+    "bytes": 90978,
+    "sha256": "e1a4e8c450fb683a57abd17b6e5336d32f703aedd480b2736b16b1a5e4152e2e",
+    "pages": 4,
+    "note": "Визуальный нотный источник; автоматическая транскрипция не выполнена."
+  }
+]

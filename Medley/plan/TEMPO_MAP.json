@@ -1,0 +1,1204 @@
+{
+  "meter": "4/4",
+  "ppq": 960,
+  "total_seconds": 375.493,
+  "events": [
+    {
+      "bar": 1,
+      "beat_1based": 1,
+      "tick_960": 0,
+      "bpm": 130.0,
+      "microseconds_per_quarter": 461538
+    },
+    {
+      "bar": 29,
+      "beat_1based": 2,
+      "tick_960": 108480,
+      "bpm": 130.161,
+      "microseconds_per_quarter": 460968
+    },
+    {
+      "bar": 29,
+      "beat_1based": 3,
+      "tick_960": 109440,
+      "bpm": 130.323,
+      "microseconds_per_quarter": 460395
+    },
+    {
+      "bar": 29,
+      "beat_1based": 4,
+      "tick_960": 110400,
+      "bpm": 130.484,
+      "microseconds_per_quarter": 459826
+    },
+    {
+      "bar": 30,
+      "beat_1based": 1,
+      "tick_960": 111360,
+      "bpm": 130.645,
+      "microseconds_per_quarter": 459260
+    },
+    {
+      "bar": 30,
+      "beat_1based": 2,
+      "tick_960": 112320,
+      "bpm": 130.806,
+      "microseconds_per_quarter": 458695
+    },
+    {
+      "bar": 30,
+      "beat_1based": 3,
+      "tick_960": 113280,
+      "bpm": 130.968,
+      "microseconds_per_quarter": 458127
+    },
+    {
+      "bar": 30,
+      "beat_1based": 4,
+      "tick_960": 114240,
+      "bpm": 131.129,
+      "microseconds_per_quarter": 457565
+    },
+    {
+      "bar": 31,
+      "beat_1based": 1,
+      "tick_960": 115200,
+      "bpm": 131.29,
+      "microseconds_per_quarter": 457004
+    },
+    {
+      "bar": 31,
+      "beat_1based": 2,
+      "tick_960": 116160,
+      "bpm": 131.452,
+      "microseconds_per_quarter": 456440
+    },
+    {
+      "bar": 31,
+      "beat_1based": 3,
+      "tick_960": 117120,
+      "bpm": 131.613,
+      "microseconds_per_quarter": 455882
+    },
+    {
+      "bar": 31,
+      "beat_1based": 4,
+      "tick_960": 118080,
+      "bpm": 131.774,
+      "microseconds_per_quarter": 455325
+    },
+    {
+      "bar": 32,
+      "beat_1based": 1,
+      "tick_960": 119040,
+      "bpm": 131.935,
+      "microseconds_per_quarter": 454769
+    },
+    {
+      "bar": 32,
+      "beat_1based": 2,
+      "tick_960": 120000,
+      "bpm": 132.097,
+      "microseconds_per_quarter": 454212
+    },
+    {
+      "bar": 32,
+      "beat_1based": 3,
+      "tick_960": 120960,
+      "bpm": 132.258,
+      "microseconds_per_quarter": 453659
+    },
+    {
+      "bar": 32,
+      "beat_1based": 4,
+      "tick_960": 121920,
+      "bpm": 132.419,
+      "microseconds_per_quarter": 453107
+    },
+    {
+      "bar": 33,
+      "beat_1based": 1,
+      "tick_960": 122880,
+      "bpm": 132.581,
+      "microseconds_per_quarter": 452554
+    },
+    {
+      "bar": 33,
+      "beat_1based": 2,
+      "tick_960": 123840,
+      "bpm": 132.742,
+      "microseconds_per_quarter": 452005
+    },
+    {
+      "bar": 33,
+      "beat_1based": 3,
+      "tick_960": 124800,
+      "bpm": 132.903,
+      "microseconds_per_quarter": 451457
+    },
+    {
+      "bar": 33,
+      "beat_1based": 4,
+      "tick_960": 125760,
+      "bpm": 133.065,
+      "microseconds_per_quarter": 450907
+    },
+    {
+      "bar": 34,
+      "beat_1based": 1,
+      "tick_960": 126720,
+      "bpm": 133.226,
+      "microseconds_per_quarter": 450363
+    },
+    {
+      "bar": 34,
+      "beat_1based": 2,
+      "tick_960": 127680,
+      "bpm": 133.387,
+      "microseconds_per_quarter": 449819
+    },
+    {
+      "bar": 34,
+      "beat_1based": 3,
+      "tick_960": 128640,
+      "bpm": 133.548,
+      "microseconds_per_quarter": 449277
+    },
+    {
+      "bar": 34,
+      "beat_1based": 4,
+      "tick_960": 129600,
+      "bpm": 133.71,
+      "microseconds_per_quarter": 448732
+    },
+    {
+      "bar": 35,
+      "beat_1based": 1,
+      "tick_960": 130560,
+      "bpm": 133.871,
+      "microseconds_per_quarter": 448193
+    },
+    {
+      "bar": 35,
+      "beat_1based": 2,
+      "tick_960": 131520,
+      "bpm": 134.032,
+      "microseconds_per_quarter": 447654
+    },
+    {
+      "bar": 35,
+      "beat_1based": 3,
+      "tick_960": 132480,
+      "bpm": 134.194,
+      "microseconds_per_quarter": 447114
+    },
+    {
+      "bar": 35,
+      "beat_1based": 4,
+      "tick_960": 133440,
+      "bpm": 134.355,
+      "microseconds_per_quarter": 446578
+    },
+    {
+      "bar": 36,
+      "beat_1based": 1,
+      "tick_960": 134400,
+      "bpm": 134.516,
+      "microseconds_per_quarter": 446044
+    },
+    {
+      "bar": 36,
+      "beat_1based": 2,
+      "tick_960": 135360,
+      "bpm": 134.677,
+      "microseconds_per_quarter": 445510
+    },
+    {
+      "bar": 36,
+      "beat_1based": 3,
+      "tick_960": 136320,
+      "bpm": 134.839,
+      "microseconds_per_quarter": 444975
+    },
+    {
+      "bar": 36,
+      "beat_1based": 4,
+      "tick_960": 137280,
+      "bpm": 135.0,
+      "microseconds_per_quarter": 444444
+    },
+    {
+      "bar": 69,
+      "beat_1based": 2,
+      "tick_960": 262080,
+      "bpm": 135.161,
+      "microseconds_per_quarter": 443915
+    },
+    {
+      "bar": 69,
+      "beat_1based": 3,
+      "tick_960": 263040,
+      "bpm": 135.323,
+      "microseconds_per_quarter": 443384
+    },
+    {
+      "bar": 69,
+      "beat_1based": 4,
+      "tick_960": 264000,
+      "bpm": 135.484,
+      "microseconds_per_quarter": 442857
+    },
+    {
+      "bar": 70,
+      "beat_1based": 1,
+      "tick_960": 264960,
+      "bpm": 135.645,
+      "microseconds_per_quarter": 442331
+    },
+    {
+      "bar": 70,
+      "beat_1based": 2,
+      "tick_960": 265920,
+      "bpm": 135.806,
+      "microseconds_per_quarter": 441807
+    },
+    {
+      "bar": 70,
+      "beat_1based": 3,
+      "tick_960": 266880,
+      "bpm": 135.968,
+      "microseconds_per_quarter": 441280
+    },
+    {
+      "bar": 70,
+      "beat_1based": 4,
+      "tick_960": 267840,
+      "bpm": 136.129,
+      "microseconds_per_quarter": 440758
+    },
+    {
+      "bar": 71,
+      "beat_1based": 1,
+      "tick_960": 268800,
+      "bpm": 136.29,
+      "microseconds_per_quarter": 440238
+    },
+    {
+      "bar": 71,
+      "beat_1based": 2,
+      "tick_960": 269760,
+      "bpm": 136.452,
+      "microseconds_per_quarter": 439715
+    },
+    {
+      "bar": 71,
+      "beat_1based": 3,
+      "tick_960": 270720,
+      "bpm": 136.613,
+      "microseconds_per_quarter": 439197
+    },
+    {
+      "bar": 71,
+      "beat_1based": 4,
+      "tick_960": 271680,
+      "bpm": 136.774,
+      "microseconds_per_quarter": 438680
+    },
+    {
+      "bar": 72,
+      "beat_1based": 1,
+      "tick_960": 272640,
+      "bpm": 136.935,
+      "microseconds_per_quarter": 438164
+    },
+    {
+      "bar": 72,
+      "beat_1based": 2,
+      "tick_960": 273600,
+      "bpm": 137.097,
+      "microseconds_per_quarter": 437646
+    },
+    {
+      "bar": 72,
+      "beat_1based": 3,
+      "tick_960": 274560,
+      "bpm": 137.258,
+      "microseconds_per_quarter": 437133
+    },
+    {
+      "bar": 72,
+      "beat_1based": 4,
+      "tick_960": 275520,
+      "bpm": 137.419,
+      "microseconds_per_quarter": 436621
+    },
+    {
+      "bar": 73,
+      "beat_1based": 1,
+      "tick_960": 276480,
+      "bpm": 137.581,
+      "microseconds_per_quarter": 436107
+    },
+    {
+      "bar": 73,
+      "beat_1based": 2,
+      "tick_960": 277440,
+      "bpm": 137.742,
+      "microseconds_per_quarter": 435597
+    },
+    {
+      "bar": 73,
+      "beat_1based": 3,
+      "tick_960": 278400,
+      "bpm": 137.903,
+      "microseconds_per_quarter": 435088
+    },
+    {
+      "bar": 73,
+      "beat_1based": 4,
+      "tick_960": 279360,
+      "bpm": 138.065,
+      "microseconds_per_quarter": 434578
+    },
+    {
+      "bar": 74,
+      "beat_1based": 1,
+      "tick_960": 280320,
+      "bpm": 138.226,
+      "microseconds_per_quarter": 434072
+    },
+    {
+      "bar": 74,
+      "beat_1based": 2,
+      "tick_960": 281280,
+      "bpm": 138.387,
+      "microseconds_per_quarter": 433567
+    },
+    {
+      "bar": 74,
+      "beat_1based": 3,
+      "tick_960": 282240,
+      "bpm": 138.548,
+      "microseconds_per_quarter": 433063
+    },
+    {
+      "bar": 74,
+      "beat_1based": 4,
+      "tick_960": 283200,
+      "bpm": 138.71,
+      "microseconds_per_quarter": 432557
+    },
+    {
+      "bar": 75,
+      "beat_1based": 1,
+      "tick_960": 284160,
+      "bpm": 138.871,
+      "microseconds_per_quarter": 432056
+    },
+    {
+      "bar": 75,
+      "beat_1based": 2,
+      "tick_960": 285120,
+      "bpm": 139.032,
+      "microseconds_per_quarter": 431555
+    },
+    {
+      "bar": 75,
+      "beat_1based": 3,
+      "tick_960": 286080,
+      "bpm": 139.194,
+      "microseconds_per_quarter": 431053
+    },
+    {
+      "bar": 75,
+      "beat_1based": 4,
+      "tick_960": 287040,
+      "bpm": 139.355,
+      "microseconds_per_quarter": 430555
+    },
+    {
+      "bar": 76,
+      "beat_1based": 1,
+      "tick_960": 288000,
+      "bpm": 139.516,
+      "microseconds_per_quarter": 430058
+    },
+    {
+      "bar": 76,
+      "beat_1based": 2,
+      "tick_960": 288960,
+      "bpm": 139.677,
+      "microseconds_per_quarter": 429562
+    },
+    {
+      "bar": 76,
+      "beat_1based": 3,
+      "tick_960": 289920,
+      "bpm": 139.839,
+      "microseconds_per_quarter": 429065
+    },
+    {
+      "bar": 76,
+      "beat_1based": 4,
+      "tick_960": 290880,
+      "bpm": 140.0,
+      "microseconds_per_quarter": 428571
+    },
+    {
+      "bar": 109,
+      "beat_1based": 2,
+      "tick_960": 415680,
+      "bpm": 139.065,
+      "microseconds_per_quarter": 431453
+    },
+    {
+      "bar": 109,
+      "beat_1based": 3,
+      "tick_960": 416640,
+      "bpm": 138.129,
+      "microseconds_per_quarter": 434377
+    },
+    {
+      "bar": 109,
+      "beat_1based": 4,
+      "tick_960": 417600,
+      "bpm": 137.194,
+      "microseconds_per_quarter": 437337
+    },
+    {
+      "bar": 110,
+      "beat_1based": 1,
+      "tick_960": 418560,
+      "bpm": 136.258,
+      "microseconds_per_quarter": 440341
+    },
+    {
+      "bar": 110,
+      "beat_1based": 2,
+      "tick_960": 419520,
+      "bpm": 135.323,
+      "microseconds_per_quarter": 443384
+    },
+    {
+      "bar": 110,
+      "beat_1based": 3,
+      "tick_960": 420480,
+      "bpm": 134.387,
+      "microseconds_per_quarter": 446472
+    },
+    {
+      "bar": 110,
+      "beat_1based": 4,
+      "tick_960": 421440,
+      "bpm": 133.452,
+      "microseconds_per_quarter": 449600
+    },
+    {
+      "bar": 111,
+      "beat_1based": 1,
+      "tick_960": 422400,
+      "bpm": 132.516,
+      "microseconds_per_quarter": 452776
+    },
+    {
+      "bar": 111,
+      "beat_1based": 2,
+      "tick_960": 423360,
+      "bpm": 131.581,
+      "microseconds_per_quarter": 455993
+    },
+    {
+      "bar": 111,
+      "beat_1based": 3,
+      "tick_960": 424320,
+      "bpm": 130.645,
+      "microseconds_per_quarter": 459260
+    },
+    {
+      "bar": 111,
+      "beat_1based": 4,
+      "tick_960": 425280,
+      "bpm": 129.71,
+      "microseconds_per_quarter": 462570
+    },
+    {
+      "bar": 112,
+      "beat_1based": 1,
+      "tick_960": 426240,
+      "bpm": 128.774,
+      "microseconds_per_quarter": 465933
+    },
+    {
+      "bar": 112,
+      "beat_1based": 2,
+      "tick_960": 427200,
+      "bpm": 127.839,
+      "microseconds_per_quarter": 469340
+    },
+    {
+      "bar": 112,
+      "beat_1based": 3,
+      "tick_960": 428160,
+      "bpm": 126.903,
+      "microseconds_per_quarter": 472802
+    },
+    {
+      "bar": 112,
+      "beat_1based": 4,
+      "tick_960": 429120,
+      "bpm": 125.968,
+      "microseconds_per_quarter": 476311
+    },
+    {
+      "bar": 113,
+      "beat_1based": 1,
+      "tick_960": 430080,
+      "bpm": 125.032,
+      "microseconds_per_quarter": 479877
+    },
+    {
+      "bar": 113,
+      "beat_1based": 2,
+      "tick_960": 431040,
+      "bpm": 124.097,
+      "microseconds_per_quarter": 483493
+    },
+    {
+      "bar": 113,
+      "beat_1based": 3,
+      "tick_960": 432000,
+      "bpm": 123.161,
+      "microseconds_per_quarter": 487167
+    },
+    {
+      "bar": 113,
+      "beat_1based": 4,
+      "tick_960": 432960,
+      "bpm": 122.226,
+      "microseconds_per_quarter": 490894
+    },
+    {
+      "bar": 114,
+      "beat_1based": 1,
+      "tick_960": 433920,
+      "bpm": 121.29,
+      "microseconds_per_quarter": 494682
+    },
+    {
+      "bar": 114,
+      "beat_1based": 2,
+      "tick_960": 434880,
+      "bpm": 120.355,
+      "microseconds_per_quarter": 498525
+    },
+    {
+      "bar": 114,
+      "beat_1based": 3,
+      "tick_960": 435840,
+      "bpm": 119.419,
+      "microseconds_per_quarter": 502433
+    },
+    {
+      "bar": 114,
+      "beat_1based": 4,
+      "tick_960": 436800,
+      "bpm": 118.484,
+      "microseconds_per_quarter": 506397
+    },
+    {
+      "bar": 115,
+      "beat_1based": 1,
+      "tick_960": 437760,
+      "bpm": 117.548,
+      "microseconds_per_quarter": 510430
+    },
+    {
+      "bar": 115,
+      "beat_1based": 2,
+      "tick_960": 438720,
+      "bpm": 116.613,
+      "microseconds_per_quarter": 514522
+    },
+    {
+      "bar": 115,
+      "beat_1based": 3,
+      "tick_960": 439680,
+      "bpm": 115.677,
+      "microseconds_per_quarter": 518686
+    },
+    {
+      "bar": 115,
+      "beat_1based": 4,
+      "tick_960": 440640,
+      "bpm": 114.742,
+      "microseconds_per_quarter": 522912
+    },
+    {
+      "bar": 116,
+      "beat_1based": 1,
+      "tick_960": 441600,
+      "bpm": 113.806,
+      "microseconds_per_quarter": 527213
+    },
+    {
+      "bar": 116,
+      "beat_1based": 2,
+      "tick_960": 442560,
+      "bpm": 112.871,
+      "microseconds_per_quarter": 531580
+    },
+    {
+      "bar": 116,
+      "beat_1based": 3,
+      "tick_960": 443520,
+      "bpm": 111.935,
+      "microseconds_per_quarter": 536025
+    },
+    {
+      "bar": 116,
+      "beat_1based": 4,
+      "tick_960": 444480,
+      "bpm": 111.0,
+      "microseconds_per_quarter": 540541
+    },
+    {
+      "bar": 143,
+      "beat_1based": 2,
+      "tick_960": 546240,
+      "bpm": 111.29,
+      "microseconds_per_quarter": 539132
+    },
+    {
+      "bar": 143,
+      "beat_1based": 3,
+      "tick_960": 547200,
+      "bpm": 111.581,
+      "microseconds_per_quarter": 537726
+    },
+    {
+      "bar": 143,
+      "beat_1based": 4,
+      "tick_960": 548160,
+      "bpm": 111.871,
+      "microseconds_per_quarter": 536332
+    },
+    {
+      "bar": 144,
+      "beat_1based": 1,
+      "tick_960": 549120,
+      "bpm": 112.161,
+      "microseconds_per_quarter": 534945
+    },
+    {
+      "bar": 144,
+      "beat_1based": 2,
+      "tick_960": 550080,
+      "bpm": 112.452,
+      "microseconds_per_quarter": 533561
+    },
+    {
+      "bar": 144,
+      "beat_1based": 3,
+      "tick_960": 551040,
+      "bpm": 112.742,
+      "microseconds_per_quarter": 532189
+    },
+    {
+      "bar": 144,
+      "beat_1based": 4,
+      "tick_960": 552000,
+      "bpm": 113.032,
+      "microseconds_per_quarter": 530823
+    },
+    {
+      "bar": 145,
+      "beat_1based": 1,
+      "tick_960": 552960,
+      "bpm": 113.323,
+      "microseconds_per_quarter": 529460
+    },
+    {
+      "bar": 145,
+      "beat_1based": 2,
+      "tick_960": 553920,
+      "bpm": 113.613,
+      "microseconds_per_quarter": 528109
+    },
+    {
+      "bar": 145,
+      "beat_1based": 3,
+      "tick_960": 554880,
+      "bpm": 113.903,
+      "microseconds_per_quarter": 526764
+    },
+    {
+      "bar": 145,
+      "beat_1based": 4,
+      "tick_960": 555840,
+      "bpm": 114.194,
+      "microseconds_per_quarter": 525422
+    },
+    {
+      "bar": 146,
+      "beat_1based": 1,
+      "tick_960": 556800,
+      "bpm": 114.484,
+      "microseconds_per_quarter": 524091
+    },
+    {
+      "bar": 146,
+      "beat_1based": 2,
+      "tick_960": 557760,
+      "bpm": 114.774,
+      "microseconds_per_quarter": 522766
+    },
+    {
+      "bar": 146,
+      "beat_1based": 3,
+      "tick_960": 558720,
+      "bpm": 115.065,
+      "microseconds_per_quarter": 521444
+    },
+    {
+      "bar": 146,
+      "beat_1based": 4,
+      "tick_960": 559680,
+      "bpm": 115.355,
+      "microseconds_per_quarter": 520134
+    },
+    {
+      "bar": 147,
+      "beat_1based": 1,
+      "tick_960": 560640,
+      "bpm": 115.645,
+      "microseconds_per_quarter": 518829
+    },
+    {
+      "bar": 147,
+      "beat_1based": 2,
+      "tick_960": 561600,
+      "bpm": 115.935,
+      "microseconds_per_quarter": 517531
+    },
+    {
+      "bar": 147,
+      "beat_1based": 3,
+      "tick_960": 562560,
+      "bpm": 116.226,
+      "microseconds_per_quarter": 516236
+    },
+    {
+      "bar": 147,
+      "beat_1based": 4,
+      "tick_960": 563520,
+      "bpm": 116.516,
+      "microseconds_per_quarter": 514951
+    },
+    {
+      "bar": 148,
+      "beat_1based": 1,
+      "tick_960": 564480,
+      "bpm": 116.806,
+      "microseconds_per_quarter": 513672
+    },
+    {
+      "bar": 148,
+      "beat_1based": 2,
+      "tick_960": 565440,
+      "bpm": 117.097,
+      "microseconds_per_quarter": 512396
+    },
+    {
+      "bar": 148,
+      "beat_1based": 3,
+      "tick_960": 566400,
+      "bpm": 117.387,
+      "microseconds_per_quarter": 511130
+    },
+    {
+      "bar": 148,
+      "beat_1based": 4,
+      "tick_960": 567360,
+      "bpm": 117.677,
+      "microseconds_per_quarter": 509870
+    },
+    {
+      "bar": 149,
+      "beat_1based": 1,
+      "tick_960": 568320,
+      "bpm": 117.968,
+      "microseconds_per_quarter": 508613
+    },
+    {
+      "bar": 149,
+      "beat_1based": 2,
+      "tick_960": 569280,
+      "bpm": 118.258,
+      "microseconds_per_quarter": 507365
+    },
+    {
+      "bar": 149,
+      "beat_1based": 3,
+      "tick_960": 570240,
+      "bpm": 118.548,
+      "microseconds_per_quarter": 506124
+    },
+    {
+      "bar": 149,
+      "beat_1based": 4,
+      "tick_960": 571200,
+      "bpm": 118.839,
+      "microseconds_per_quarter": 504885
+    },
+    {
+      "bar": 150,
+      "beat_1based": 1,
+      "tick_960": 572160,
+      "bpm": 119.129,
+      "microseconds_per_quarter": 503656
+    },
+    {
+      "bar": 150,
+      "beat_1based": 2,
+      "tick_960": 573120,
+      "bpm": 119.419,
+      "microseconds_per_quarter": 502433
+    },
+    {
+      "bar": 150,
+      "beat_1based": 3,
+      "tick_960": 574080,
+      "bpm": 119.71,
+      "microseconds_per_quarter": 501211
+    },
+    {
+      "bar": 150,
+      "beat_1based": 4,
+      "tick_960": 575040,
+      "bpm": 120.0,
+      "microseconds_per_quarter": 500000
+    },
+    {
+      "bar": 179,
+      "beat_1based": 2,
+      "tick_960": 684480,
+      "bpm": 120.323,
+      "microseconds_per_quarter": 498658
+    },
+    {
+      "bar": 179,
+      "beat_1based": 3,
+      "tick_960": 685440,
+      "bpm": 120.645,
+      "microseconds_per_quarter": 497327
+    },
+    {
+      "bar": 179,
+      "beat_1based": 4,
+      "tick_960": 686400,
+      "bpm": 120.968,
+      "microseconds_per_quarter": 495999
+    },
+    {
+      "bar": 180,
+      "beat_1based": 1,
+      "tick_960": 687360,
+      "bpm": 121.29,
+      "microseconds_per_quarter": 494682
+    },
+    {
+      "bar": 180,
+      "beat_1based": 2,
+      "tick_960": 688320,
+      "bpm": 121.613,
+      "microseconds_per_quarter": 493368
+    },
+    {
+      "bar": 180,
+      "beat_1based": 3,
+      "tick_960": 689280,
+      "bpm": 121.935,
+      "microseconds_per_quarter": 492065
+    },
+    {
+      "bar": 180,
+      "beat_1based": 4,
+      "tick_960": 690240,
+      "bpm": 122.258,
+      "microseconds_per_quarter": 490765
+    },
+    {
+      "bar": 181,
+      "beat_1based": 1,
+      "tick_960": 691200,
+      "bpm": 122.581,
+      "microseconds_per_quarter": 489472
+    },
+    {
+      "bar": 181,
+      "beat_1based": 2,
+      "tick_960": 692160,
+      "bpm": 122.903,
+      "microseconds_per_quarter": 488190
+    },
+    {
+      "bar": 181,
+      "beat_1based": 3,
+      "tick_960": 693120,
+      "bpm": 123.226,
+      "microseconds_per_quarter": 486910
+    },
+    {
+      "bar": 181,
+      "beat_1based": 4,
+      "tick_960": 694080,
+      "bpm": 123.548,
+      "microseconds_per_quarter": 485641
+    },
+    {
+      "bar": 182,
+      "beat_1based": 1,
+      "tick_960": 695040,
+      "bpm": 123.871,
+      "microseconds_per_quarter": 484375
+    },
+    {
+      "bar": 182,
+      "beat_1based": 2,
+      "tick_960": 696000,
+      "bpm": 124.194,
+      "microseconds_per_quarter": 483115
+    },
+    {
+      "bar": 182,
+      "beat_1based": 3,
+      "tick_960": 696960,
+      "bpm": 124.516,
+      "microseconds_per_quarter": 481866
+    },
+    {
+      "bar": 182,
+      "beat_1based": 4,
+      "tick_960": 697920,
+      "bpm": 124.839,
+      "microseconds_per_quarter": 480619
+    },
+    {
+      "bar": 183,
+      "beat_1based": 1,
+      "tick_960": 698880,
+      "bpm": 125.161,
+      "microseconds_per_quarter": 479383
+    },
+    {
+      "bar": 183,
+      "beat_1based": 2,
+      "tick_960": 699840,
+      "bpm": 125.484,
+      "microseconds_per_quarter": 478149
+    },
+    {
+      "bar": 183,
+      "beat_1based": 3,
+      "tick_960": 700800,
+      "bpm": 125.806,
+      "microseconds_per_quarter": 476925
+    },
+    {
+      "bar": 183,
+      "beat_1based": 4,
+      "tick_960": 701760,
+      "bpm": 126.129,
+      "microseconds_per_quarter": 475703
+    },
+    {
+      "bar": 184,
+      "beat_1based": 1,
+      "tick_960": 702720,
+      "bpm": 126.452,
+      "microseconds_per_quarter": 474488
+    },
+    {
+      "bar": 184,
+      "beat_1based": 2,
+      "tick_960": 703680,
+      "bpm": 126.774,
+      "microseconds_per_quarter": 473283
+    },
+    {
+      "bar": 184,
+      "beat_1based": 3,
+      "tick_960": 704640,
+      "bpm": 127.097,
+      "microseconds_per_quarter": 472080
+    },
+    {
+      "bar": 184,
+      "beat_1based": 4,
+      "tick_960": 705600,
+      "bpm": 127.419,
+      "microseconds_per_quarter": 470887
+    },
+    {
+      "bar": 185,
+      "beat_1based": 1,
+      "tick_960": 706560,
+      "bpm": 127.742,
+      "microseconds_per_quarter": 469697
+    },
+    {
+      "bar": 185,
+      "beat_1based": 2,
+      "tick_960": 707520,
+      "bpm": 128.065,
+      "microseconds_per_quarter": 468512
+    },
+    {
+      "bar": 185,
+      "beat_1based": 3,
+      "tick_960": 708480,
+      "bpm": 128.387,
+      "microseconds_per_quarter": 467337
+    },
+    {
+      "bar": 185,
+      "beat_1based": 4,
+      "tick_960": 709440,
+      "bpm": 128.71,
+      "microseconds_per_quarter": 466164
+    },
+    {
+      "bar": 186,
+      "beat_1based": 1,
+      "tick_960": 710400,
+      "bpm": 129.032,
+      "microseconds_per_quarter": 465001
+    },
+    {
+      "bar": 186,
+      "beat_1based": 2,
+      "tick_960": 711360,
+      "bpm": 129.355,
+      "microseconds_per_quarter": 463840
+    },
+    {
+      "bar": 186,
+      "beat_1based": 3,
+      "tick_960": 712320,
+      "bpm": 129.677,
+      "microseconds_per_quarter": 462688
+    },
+    {
+      "bar": 186,
+      "beat_1based": 4,
+      "tick_960": 713280,
+      "bpm": 130.0,
+      "microseconds_per_quarter": 461538
+    },
+    {
+      "bar": 195,
+      "beat_1based": 2,
+      "tick_960": 745920,
+      "bpm": 126.8,
+      "microseconds_per_quarter": 473186
+    },
+    {
+      "bar": 195,
+      "beat_1based": 3,
+      "tick_960": 746880,
+      "bpm": 123.6,
+      "microseconds_per_quarter": 485437
+    },
+    {
+      "bar": 195,
+      "beat_1based": 4,
+      "tick_960": 747840,
+      "bpm": 120.4,
+      "microseconds_per_quarter": 498339
+    },
+    {
+      "bar": 196,
+      "beat_1based": 1,
+      "tick_960": 748800,
+      "bpm": 117.2,
+      "microseconds_per_quarter": 511945
+    },
+    {
+      "bar": 196,
+      "beat_1based": 2,
+      "tick_960": 749760,
+      "bpm": 114.0,
+      "microseconds_per_quarter": 526316
+    },
+    {
+      "bar": 196,
+      "beat_1based": 3,
+      "tick_960": 750720,
+      "bpm": 110.8,
+      "microseconds_per_quarter": 541516
+    },
+    {
+      "bar": 196,
+      "beat_1based": 4,
+      "tick_960": 751680,
+      "bpm": 107.6,
+      "microseconds_per_quarter": 557621
+    },
+    {
+      "bar": 197,
+      "beat_1based": 1,
+      "tick_960": 752640,
+      "bpm": 104.4,
+      "microseconds_per_quarter": 574713
+    },
+    {
+      "bar": 197,
+      "beat_1based": 2,
+      "tick_960": 753600,
+      "bpm": 101.2,
+      "microseconds_per_quarter": 592885
+    },
+    {
+      "bar": 197,
+      "beat_1based": 3,
+      "tick_960": 754560,
+      "bpm": 98.0,
+      "microseconds_per_quarter": 612245
+    },
+    {
+      "bar": 197,
+      "beat_1based": 4,
+      "tick_960": 755520,
+      "bpm": 94.8,
+      "microseconds_per_quarter": 632911
+    },
+    {
+      "bar": 198,
+      "beat_1based": 1,
+      "tick_960": 756480,
+      "bpm": 91.6,
+      "microseconds_per_quarter": 655022
+    },
+    {
+      "bar": 198,
+      "beat_1based": 2,
+      "tick_960": 757440,
+      "bpm": 88.4,
+      "microseconds_per_quarter": 678733
+    },
+    {
+      "bar": 198,
+      "beat_1based": 3,
+      "tick_960": 758400,
+      "bpm": 85.2,
+      "microseconds_per_quarter": 704225
+    },
+    {
+      "bar": 198,
+      "beat_1based": 4,
+      "tick_960": 759360,
+      "bpm": 82.0,
+      "microseconds_per_quarter": 731707
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Third-party source material (copyrighted songs / sheet-music scans): kept local, not published
+sources/
+analysis/*.png
+__pycache__/
