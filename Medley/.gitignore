@@ -2,3 +2,4 @@
 sources/
 analysis/*.png
 __pycache__/
+intermediate/render/
